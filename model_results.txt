@@ -1,0 +1,13 @@
+Starting Tests...
+[410] gpt2 (Old)
+Response: {"error":"https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead."}
+---
+[410] openai-community/gpt2
+Response: {"error":"https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead."}
+---
+[410] facebook/opt-125m (Standard)
+Response: {"error":"https://api-inference.huggingface.co is no longer supported. Please use https://router.huggingface.co instead."}
+---
+[404] facebook/opt-125m (Router)
+Response: Not Found
+---
